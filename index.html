@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nadiyah &amp; Ildaris</title>
+<meta name="description" content="งานวะลีมะฮฺ (มงคลสมรส) Nadiyah &amp; Ildaris — วันเสาร์ที่ 9 มกราคม 2027">
+<meta property="og:title" content="Nadiyah & Ildaris — Walimah">
+<meta property="og:description" content="วันเสาร์ที่ 9 มกราคม 2027 · หมู่บ้านโชคดี โคกเคียน นราธิวาส">
+<meta property="og:image" content="assets/card.jpg">
+<meta name="theme-color" content="#f6efe7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Pinyon+Script&family=Noto+Serif+Thai:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-closed">
+
+<!-- ========== HERO: envelope → card ========== -->
+<section class="hero" aria-label="Invitation">
+  <p class="eyebrow reveal-in">The Walimah of</p>
+  <h1 class="hero-names reveal-in">Nadiyah <span>&amp;</span> Ildaris</h1>
+
+  <div class="stage">
+    <!-- Envelope -->
+    <div class="env" id="env">
+      <div class="env-back"></div>
+      <div class="pocket"><img class="card-inner" id="cardInner" src="assets/card.jpg" alt=""></div>
+      <div class="env-front">
+        <span class="f-left"></span><span class="f-right"></span><span class="f-bottom"></span>
+      </div>
+      <div class="env-flap" id="flap"><span></span></div>
+      <button class="seal" id="seal" aria-label="แตะเพื่อเปิดการ์ด / Tap to open">
+        <span class="seal-mono">N<i>&amp;</i>I</span>
+      </button>
+    </div>
+
+    <!-- Final card spot -->
+    <figure class="card-final" id="cardFinal">
+      <img src="assets/card.jpg" alt="การ์ดเชิญงานวะลีมะฮฺ Nadiyah & Ildaris วันเสาร์ที่ 9 มกราคม 2027 เวลา 10:00 - 18:00 ณ หมู่บ้านโชคดี โคกเคียน นราธิวาส">
+    </figure>
+  </div>
+
+  <p class="hint" id="hint"><span class="th">แตะที่ตราประทับเพื่อเปิดการ์ด</span><span class="en">tap the seal to open</span></p>
+  <a class="scroll-cue" id="scrollCue" href="#date" aria-label="Scroll for details"><span></span></a>
+</section>
+
+<!-- ========== DETAILS ========== -->
+<main class="details" id="details">
+
+  <section class="block" id="date">
+    <p class="arabic reveal">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+    <p class="kicker reveal">Save the date</p>
+    <div class="bigdate reveal">
+      <div><small>วันเสาร์</small><small class="en">Saturday</small></div>
+      <strong>09</strong>
+      <div><small>มกราคม 2027</small><small class="en">January</small></div>
+    </div>
+    <p class="time reveal">10:00 – 18:00 น.</p>
+
+    <div class="countdown reveal" id="countdown" aria-live="polite">
+      <div><b data-k="d">0</b><span>วัน</span></div>
+      <div><b data-k="h">0</b><span>ชั่วโมง</span></div>
+      <div><b data-k="m">0</b><span>นาที</span></div>
+      <div><b data-k="s">0</b><span>วินาที</span></div>
+    </div>
+    <button class="btn ghost reveal" id="addCal">+ เพิ่มลงปฏิทิน</button>
+  </section>
+
+  <div class="divider reveal" aria-hidden="true"><i></i><span>❀</span><i></i></div>
+
+  <section class="block">
+    <p class="kicker reveal">With the blessing of our families</p>
+    <div class="families reveal">
+      <div>
+        <p>อิสมาแอล เจ๊ะโกะ</p>
+        <p>ซานิดา สาและ</p>
+      </div>
+      <span class="and">และ</span>
+      <div>
+        <p>อับดุลเลาะ มะลี</p>
+        <p>ยูไบด๊ะ ยูโซ๊ะ</p>
+      </div>
+    </div>
+    <p class="invite reveal">มีความยินดีเรียนเชิญท่านเพื่อเป็นเกียรติ<br>และร่วมรับประทานอาหารเนื่องในงานวะลีมะฮฺ (มงคลสมรส)<br>ระหว่าง</p>
+    <h2 class="script reveal">Nadiyah <span>&amp;</span> Ildaris</h2>
+  </section>
+
+  <div class="divider reveal" aria-hidden="true"><i></i><span>❀</span><i></i></div>
+
+  <section class="block">
+    <p class="kicker reveal">Venue</p>
+    <h3 class="venue reveal">หมู่บ้านโชคดี<br><small>โคกเคียน · นราธิวาส</small></h3>
+    <figure class="qr reveal">
+      <img src="assets/qr.png" alt="QR code แผนที่ไปงาน" width="140" height="140">
+      <figcaption>สแกนเพื่อดูแผนที่</figcaption>
+    </figure>
+    <a class="btn reveal" id="mapBtn" target="_blank" rel="noopener"
+       href="https://www.google.com/maps/search/?api=1&query=%E0%B9%82%E0%B8%84%E0%B8%81%E0%B9%80%E0%B8%84%E0%B8%B5%E0%B8%A2%E0%B8%99+%E0%B8%99%E0%B8%A3%E0%B8%B2%E0%B8%98%E0%B8%B4%E0%B8%A7%E0%B8%B2%E0%B8%AA">
+      เปิดใน Google Maps
+    </a>
+  </section>
+
+  <div class="divider reveal" aria-hidden="true"><i></i><span>❀</span><i></i></div>
+
+  <section class="block">
+    <p class="kicker reveal">Theme colours</p>
+    <ul class="palette reveal">
+      <li style="--c:#e8b9b5"><span></span>Blush</li>
+      <li style="--c:#f3ece1"><span></span>Cream</li>
+      <li style="--c:#6e4c3b"><span></span>Cocoa</li>
+      <li style="--c:#a9b8a0"><span></span>Sage</li>
+    </ul>
+  </section>
+
+  <footer class="foot reveal">
+    <p class="script small">Thank you</p>
+    <p>ขอบคุณที่ร่วมแสดงความยินดีกับเรา</p>
+    <button class="replay" id="replay">เปิดซองอีกครั้ง</button>
+  </footer>
+</main>
+
+<div class="petals" id="petals" aria-hidden="true"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
