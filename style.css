@@ -52,15 +52,20 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   color: var(--muted);
   font-size: 1rem;
 }
-.hero-names {
-  font-family: var(--script);
-  font-weight: 400;
-  font-size: clamp(2.4rem, 9vw, 3.6rem);
-  line-height: 1.1;
+.hero-names, .names {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(1.55rem, 6.6vw, 2.6rem);
+  letter-spacing: .1em;
+  text-align: center;
+  white-space: nowrap;
+  text-transform: uppercase;
+  line-height: 1.15;
   color: var(--cocoa);
-  margin-top: 2px;
+  margin-top: 4px;
 }
-.hero-names span, .script span { font-family: var(--serif); font-style: italic; font-size: .6em; color: var(--blush); padding: 0 .1em; }
+.hero-names span, .names span { font-style: italic; font-weight: 400; text-transform: none; letter-spacing: 0; color: var(--blush); padding: 0 .2em; }
+.names { margin-top: 14px; }
 
 body.is-open .eyebrow, body.is-open .hero-names { opacity: 0; transform: translateY(-10px); pointer-events: none; height: 0; margin: 0; overflow: hidden; }
 .eyebrow, .hero-names { transition: opacity .6s var(--ease), transform .6s var(--ease); }
@@ -154,14 +159,14 @@ body.is-open .eyebrow, body.is-open .hero-names { opacity: 0; transform: transla
   border-radius: 50%;
   border: 1px dashed rgba(246, 225, 200, .45);
 }
-.seal-mono {
-  font-family: var(--script);
-  font-size: 1.45rem;
-  color: #f6e3cf;
-  text-shadow: 0 1px 0 rgba(0,0,0,.25);
-  line-height: 1;
+.seal-logo {
+  width: 30px;
+  height: 46px;
+  background: #f6e3cf;
+  -webkit-mask: url("assets/logo.svg") center / contain no-repeat;
+          mask: url("assets/logo.svg") center / contain no-repeat;
+  filter: drop-shadow(0 1px 0 rgba(0,0,0,.25));
 }
-.seal-mono i { font-family: var(--serif); font-size: .7em; padding: 0 1px; }
 .seal:hover { transform: scale(1.06); }
 .seal:focus-visible { outline: 2px solid var(--cocoa); outline-offset: 6px; }
 @keyframes pulse { 50% { box-shadow: 0 0 0 10px rgba(122,84,67,0), inset 0 -3px 6px rgba(0,0,0,.25), inset 0 2px 4px rgba(255,255,255,.18), 0 6px 12px rgba(74,51,40,.3); } }
