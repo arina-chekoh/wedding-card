@@ -12,7 +12,7 @@
   --line: rgba(110, 76, 59, .18);
   --serif: "Cormorant Garamond", "Noto Serif Thai", Georgia, serif;
   --thai: "Noto Serif Thai", "Cormorant Garamond", serif;
-  --script: "Pinyon Script", cursive;
+  --script: "Allura", cursive;
   --ease: cubic-bezier(.22, .8, .24, 1);
   --env-w: min(82vw, 380px);
 }
@@ -53,18 +53,16 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   font-size: 1rem;
 }
 .hero-names, .names {
-  font-family: var(--serif);
-  font-weight: 500;
-  font-size: clamp(1.55rem, 6.6vw, 2.6rem);
-  letter-spacing: .1em;
+  font-family: var(--script);
+  font-weight: 400;
+  font-size: clamp(2.6rem, 11.5vw, 4rem);
   text-align: center;
   white-space: nowrap;
-  text-transform: uppercase;
   line-height: 1.15;
   color: var(--cocoa);
-  margin-top: 4px;
+  margin-top: 2px;
 }
-.hero-names span, .names span { font-style: italic; font-weight: 400; text-transform: none; letter-spacing: 0; color: var(--blush); padding: 0 .2em; }
+.hero-names span, .names span { font-size: .8em; color: var(--blush); padding: 0 .12em; }
 .names { margin-top: 14px; }
 
 body.is-open .eyebrow, body.is-open .hero-names { opacity: 0; transform: translateY(-10px); pointer-events: none; height: 0; margin: 0; overflow: hidden; }
@@ -314,6 +312,10 @@ body.is-open .details { display: block; }
 .btn:hover { transform: translateY(-2px); box-shadow: 0 12px 22px -10px rgba(110,76,59,.7); }
 .btn.ghost { background: transparent; color: var(--cocoa); border: 1px solid var(--cocoa); box-shadow: none; }
 .btn.ghost:hover { background: var(--cocoa); color: #fbf3ea; }
+
+.cal-label { font-size: .9rem; color: var(--muted); margin-bottom: 12px; }
+.cal-btns { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.cal-btns .btn { padding: 11px 20px; font-size: .9rem; }
 
 .divider { display: flex; align-items: center; justify-content: center; gap: 14px; color: var(--blush); }
 .divider i { height: 1px; width: 70px; background: linear-gradient(90deg, transparent, var(--blush)); }

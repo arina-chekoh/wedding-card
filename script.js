@@ -122,21 +122,4 @@
   }
   tick();
 
-  // ---------- Add to calendar (.ics) ----------
-  $('#addCal').addEventListener('click', () => {
-    const ics = [
-      'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//wedding-card//TH', 'BEGIN:VEVENT',
-      'UID:nadiyah-ildaris-20270109@wedding-card',
-      'DTSTAMP:20261201T000000Z',
-      'DTSTART:20270109T030000Z', 'DTEND:20270109T110000Z',
-      'SUMMARY:งานวะลีมะฮฺ Nadiyah & Ildaris',
-      'LOCATION:หมู่บ้านโชคดี โคกเคียน นราธิวาส',
-      'END:VEVENT', 'END:VCALENDAR',
-    ].join('\r\n');
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' }));
-    a.download = 'nadiyah-ildaris-walimah.ics';
-    a.click();
-    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-  });
 })();
