@@ -123,9 +123,9 @@
   }
   tick();
 
-  // ---------- Nasheed (YouTube, from 0:30) ----------
+  // ---------- Nasheed (YouTube, from 0:17) ----------
   const VIDEO_ID = 'c30JD23wAsw';
-  const START_AT = 30;
+  const START_AT = 17;
   const musicBtn = $('#music');
   let player, ready = false, wantPlay = false, playing = false;
 
@@ -134,7 +134,7 @@
       videoId: VIDEO_ID,
       playerVars: { start: START_AT, controls: 0, disablekb: 1, playsinline: 1, rel: 0 },
       events: {
-        onReady: () => { ready = true; player.setVolume(70); if (wantPlay) player.playVideo(); },
+        onReady: () => { ready = true; player.setVolume(35); if (wantPlay) player.playVideo(); },
         onStateChange: (e) => {
           if (e.data === YT.PlayerState.PLAYING) setPlaying(true);
           if (e.data === YT.PlayerState.PAUSED) setPlaying(false);
