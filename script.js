@@ -13,6 +13,7 @@
   async function openCard() {
     if (opening) return;
     opening = true;
+    startMusic();
     body.classList.add('is-opening');
 
     env.classList.add('s-seal');           // seal pops
@@ -121,5 +122,44 @@
     setTimeout(tick, 1000);
   }
   tick();
+
+  // ---------- Nasheed (YouTube, from 0:30) ----------
+  const VIDEO_ID = 'c30JD23wAsw';
+  const START_AT = 30;
+  const musicBtn = $('#music');
+  let player, ready = false, wantPlay = false, playing = false;
+
+  window.onYouTubeIframeAPIReady = () => {
+    player = new YT.Player('ytPlayer', {
+      videoId: VIDEO_ID,
+      playerVars: { start: START_AT, controls: 0, disablekb: 1, playsinline: 1, rel: 0 },
+      events: {
+        onReady: () => { ready = true; player.setVolume(70); if (wantPlay) player.playVideo(); },
+        onStateChange: (e) => {
+          if (e.data === YT.PlayerState.PLAYING) setPlaying(true);
+          if (e.data === YT.PlayerState.PAUSED) setPlaying(false);
+          if (e.data === YT.PlayerState.ENDED) { player.seekTo(START_AT, true); player.playVideo(); } // loop
+        },
+      },
+    });
+  };
+
+  function setPlaying(on) {
+    playing = on;
+    musicBtn.setAttribute('aria-pressed', String(on));
+    musicBtn.setAttribute('aria-label', on ? 'ปิดเสียงอนาชีด / Mute nasheed' : 'เปิดเสียงอนาชีด / Play nasheed');
+  }
+
+  function startMusic() {
+    musicBtn.classList.add('show');
+    wantPlay = true;
+    if (ready && !playing) player.playVideo();
+  }
+
+  musicBtn.addEventListener('click', () => {
+    if (!ready) { wantPlay = !wantPlay; setPlaying(wantPlay); return; }
+    if (playing) { wantPlay = false; player.pauseVideo(); }
+    else { wantPlay = true; player.playVideo(); }
+  });
 
 })();

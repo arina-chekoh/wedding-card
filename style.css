@@ -391,3 +391,23 @@ body.is-open .details { display: block; }
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
   html { scroll-behavior: auto; }
 }
+
+/* ---------- NASHEED ---------- */
+.yt-holder { position: fixed; left: -9999px; top: 0; width: 200px; height: 113px; overflow: hidden; pointer-events: none; }
+.music {
+  position: fixed; right: 18px; bottom: 18px; z-index: 70;
+  width: 46px; height: 46px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--paper); color: var(--cocoa);
+  border: 1px solid var(--line); box-shadow: 0 6px 18px rgba(74, 51, 40, .16);
+  opacity: 0; transform: scale(.8); pointer-events: none;
+  transition: opacity .5s var(--ease), transform .5s var(--ease);
+}
+.music.show { opacity: 1; transform: none; pointer-events: auto; }
+.music svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.music .music-off { display: none; }
+.music[aria-pressed="false"] .music-on { display: none; }
+.music[aria-pressed="false"] .music-off { display: block; }
+.music[aria-pressed="true"] .music-on { animation: bob 2.4s ease-in-out infinite; }
+@keyframes bob { 50% { transform: translateY(-2px) rotate(-6deg); } }
+@media (prefers-reduced-motion: reduce) { .music[aria-pressed="true"] .music-on { animation: none; } }
