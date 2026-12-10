@@ -102,7 +102,7 @@
 
   // ---------- Countdown ----------
   const EVENT_START = new Date('2027-01-09T10:00:00+07:00');
-  const EVENT_END = new Date('2027-01-09T18:00:00+07:00');
+  const EVENT_END = new Date('2027-01-09T17:00:00+07:00');
   const cd = $('#countdown');
   const cells = Object.fromEntries([...cd.querySelectorAll('b')].map((b) => [b.dataset.k, b]));
   function tick() {
